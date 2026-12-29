@@ -199,3 +199,65 @@ html.paused .specialty svg{animation-play-state:paused}
  .reportTabs button{font-size:.775rem;padding:9px 10px}
  .reportTabs:not(:empty){gap:5px}
 }
+
+/* Light Motion */
+.lmFeature,.lmSteps{--lime:#d5ff53}
+.lmFeature{grid-column:1/-1;display:grid;grid-template-columns:46% 54%;align-items:stretch;background:#151516;overflow:hidden;border-radius:20px;border:1px solid #303031}
+.lmCopy{padding:clamp(24px,3vw,50px);align-self:center}
+.lmCopy .tag{font-size:clamp(.68rem,.92vw,.91rem)}
+.lmCopy h3{font-size:clamp(2.3rem,4.2vw,4.6rem);line-height:1.02;letter-spacing:-.067em;margin:16px 0 15px}
+.lmCopy h3 span,.lmBio{color:var(--orange)}
+.lmCopy p{font-size:clamp(.96rem,1.12vw,1.14rem);line-height:1.58;letter-spacing:-.02em;color:#c2c2c6;max-width:50ch}
+.lmLinks{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.lmLinks>*{font-size:.92rem;border-radius:30px;padding:13px 19px;letter-spacing:-.022em;font-weight:580;border:1px solid #555;transition:background .22s,color .22s}
+.lmLinks a:first-child{background:#f5f5f4;color:#111;border-color:transparent}
+.lmLinks>*:hover,.lmLinks a:first-child:hover{background:var(--orange);color:#101010;border-color:transparent}
+.lmScene{position:relative;overflow:hidden;display:grid;place-items:center;container-type:inline-size;min-width:0;background:radial-gradient(ellipse at 75% 115%,#606e34,transparent 62%),linear-gradient(115deg,#20231c,#35432a 65%,#202a18)}
+.lmScene:focus-visible{outline-offset:-5px}
+.lmWindow{display:block;width:87%;border-radius:1.8cqw;background:#101113;border:1px solid #ffffff38;box-shadow:0 18px 52px #04060570;overflow:hidden;transform:rotate(-3deg);transition:transform .55s ease;margin:6.8% auto;text-align:left}
+.lmScene:hover .lmWindow{transform:rotate(0) scale(1.035)}
+.lmChrome{display:flex;align-items:center;gap:.7cqw;background:#222425;position:relative;padding:1.5cqw 2.2cqw;height:5cqw}
+.lmChrome i{background:#7c7e7e;border-radius:50%;width:.95cqw;height:.95cqw}
+.lmChrome span{position:absolute;left:29%;width:42%;text-align:center;background:#151618;color:#bbbfc1;border-radius:5cqw;font-size:1.48cqw;line-height:2.9cqw}
+.lmCanvas{display:block;position:relative;aspect-ratio:2.08;background:radial-gradient(ellipse at right bottom,#242526,transparent 70%);overflow:hidden}
+.lmBrand{height:1em;display:inline-flex;align-items:flex-end;gap:.13em;transform:skew(-17deg);margin-inline:.14em .5em}
+.lmBrand b{display:block;background:var(--lime);width:.245em;height:100%;border-radius:1em}
+.lmBrand b:first-child{height:53%}.lmBrand b:nth-child(2){height:76%}
+.lmMockBrand,.lmSlogan,.lmBrief{position:absolute;left:6%}
+.lmMockBrand{top:10%;font-size:2.35cqw;display:flex;align-items:center;font-weight:780;letter-spacing:-.05em}
+.lmSlogan{font-weight:820;font-size:6.1cqw;line-height:1.04;letter-spacing:-.08em;top:32%}
+.lmSlogan em,.lmSteps em{font-style:normal;color:var(--lime)}
+.lmBrief{display:flex;align-items:center;justify-content:space-between;gap:2.5cqw;font-size:1.74cqw;padding:.8cqw .9cqw .8cqw 1.6cqw;background:#1a1b1e;color:#d4d4d6;bottom:10%;border-radius:7cqw;border:1px solid #414345;width:39%}
+.lmBrief i{background:var(--lime);font-style:normal;font-size:2cqw;font-weight:670;color:#151713;border-radius:50%;width:3.2cqw;line-height:3.2cqw;text-align:center}
+.lmWaves{height:auto;aspect-ratio:240/140;width:60%;position:absolute;left:24%;top:6%;fill:none;stroke:#c2ed43;stroke-width:.58;opacity:.36;animation:lmOrbit 24s linear infinite}
+@keyframes lmOrbit{to{transform:rotate(360deg)}}
+.lmPreview{position:absolute;right:6%;top:12%;width:39%;height:77%;overflow:hidden;border-radius:1.8cqw;background:#151515;box-shadow:0 6px 18px #06060655}
+.lmPreview img{height:100%;width:100%;object-fit:cover;object-position:center 54%}
+.lmPreview span{position:absolute;inset:auto auto 7% 7%;background:#0a0a0abc;padding:1.5cqw;display:flex;border-radius:50%;border:1px solid #ffffff66}
+.lmPreview svg{width:2.8cqw;height:2.8cqw}
+.lmSteps{height:auto;padding:5.3%;background:radial-gradient(ellipse at top right,#394823 0,transparent 58%),#101113}
+.lmIntro{display:flex;align-items:center;font-size:1.28rem;font-weight:770;letter-spacing:-.06em}
+.lmSteps h3{max-width:12em;line-height:1.02;font-size:clamp(2rem,4.4vw,3.85rem);letter-spacing:-.063em;margin:5% 0}
+.lmSteps ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:0;margin:0}
+.lmSteps li{border-top:1px solid #ffffff42;padding-top:16px;line-height:1.47;color:#c6c6c5;font-size:.955rem;letter-spacing:-.015em}
+.lmSteps li b{display:block;color:var(--lime);margin-bottom:8px}
+#lmLinks{justify-content:center;margin-top:14px}
+#lmLinks a{font-size:.88rem;padding:10px 15px}
+.reportTabs button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.reportTabs button svg{position:static;margin:0;filter:none;width:12px;height:12px}
+@media(max-width:1280px){.tools{flex-wrap:wrap}.filters button{padding:9px 13px}}
+@media(max-width:990px){.lmLinks>*{padding:11px 13px;font-size:.83rem}.lmCopy{padding:24px}.lmWindow{width:93%}}
+@media(max-width:890px){.lmFeature{grid-template-columns:1fr}.lmScene{order:-1}.lmWindow{width:84%}.lmCopy{padding:28px}.lmLinks{margin-top:19px}}
+@media(max-width:680px){
+ .filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .filters button,.filters button:last-child{grid-column:auto;font-size:clamp(.72rem,2.85vw,.83rem);padding:10px 1px;letter-spacing:-.045em}
+ .lmFeature{border-radius:15px}.lmCopy{padding:22px 19px 24px}.lmCopy h3{margin:10px 0 12px}
+ .lmWindow{width:88%;margin:8% auto}.lmLinks{gap:7px}
+ .lmCopy .lmLinks>*{font-size:.8rem;padding:11px 12px}
+ .lmSteps{padding:21px 18px}.lmSteps ol{grid-template-columns:1fr;gap:11px}.lmSteps li{padding-top:10px;font-size:.85rem}
+ .lmSteps li b{margin-bottom:3px}.lmSteps h3{font-size:1.85rem}.lmIntro{font-size:1.05rem}
+ #lmLinks a{font-size:.79rem;padding:10px 12px}
+ .reportTabs:has(button:nth-of-type(4)){display:grid;grid-template-columns:1fr 1fr}
+}
+@media(max-width:360px){.lmCopy .lmLinks>*{padding:10px 9px;font-size:.75rem}.filters button{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){.lmWaves{animation:none}.lmWindow{transition:none}}

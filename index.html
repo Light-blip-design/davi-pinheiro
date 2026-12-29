@@ -11,14 +11,14 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="https://light-blip-design.github.io/davi-pinheiro/familia.webp">
-<meta name="description" content="Conheça os trabalhos de Davi Pinheiro em social media, audiovisual e marketing digital. Projetos para Cleide Lifestyle, Essência do Brasil e RONCO299. Solicite uma proposta.">
+<meta name="description" content="Conheça os trabalhos de Davi Pinheiro em social media, audiovisual e marketing digital. Criador do Light Motion. Projetos para Cleide Lifestyle, Essência do Brasil e RONCO299. Solicite uma proposta.">
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="inter-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="sculpture.webp" as="image">
 <link rel="stylesheet" href="style.css">
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=4" defer></script>
 <script src="motion.js" defer></script>
-<link rel="stylesheet" href="studio.css?v=3">
+<link rel="stylesheet" href="studio.css?v=4">
 </head>
 <body id="inicio">
 <a class="skip" href="#projetos">Ir aos projetos</a>
@@ -120,6 +120,7 @@
     <details name="service"><summary>Design e fotografia de produto com IA</summary><p>Parto da foto do produto para desenvolver rótulos, imagens de catálogo e peças de campanha. A mesma identidade acompanha a embalagem, a loja e as redes sociais.</p><button class="sample" data-open="lavanda-banner">Ver a campanha Lavanda Sublime</button></details>
     <details name="service"><summary>Identidade visual e design gráfico</summary><p>Desenho marcas, defino cores e tipografia e crio peças para os canais em que seu público encontra você, da foto de perfil à capa de um vídeo.</p><button class="sample" data-open="grao">Ver a transformação da Grão Norte</button></details>
     <details name="service"><summary>Apresentações de interiores em 3D</summary><p>Transformo a planta de um imóvel em imagens que ajudam o cliente a entender a circulação, a escolha de materiais e a posição dos móveis.</p><button class="sample" data-open="planta">Comparar a planta com a vista 3D</button></details>
+    <details name="service"><summary>Sites e plataformas com IA</summary><p>Desenvolvo interfaces responsivas e conecto as etapas que seu cliente percorre, do cadastro à entrega. No Light Motion, reuni a criação assistida por IA, a gestão de projetos e o pagamento em uma só plataforma.</p><button class="sample" data-open="light-motion">Conhecer o Light Motion</button></details>
     <details name="service"><summary>Automação de catálogos com IA</summary><p>Desenvolvo ferramentas para produzir imagens em série a partir do cadastro da loja, com revisão humana e integração aos canais de venda.</p><button class="sample" data-open="catalogo">Conhecer o painel da Essência do Brasil</button></details>
    </div>
   </div>
@@ -139,6 +140,7 @@
   <div><p class="tag">Sobre mim</p><h2 id="bio">Davi Pinheiro<span>.</span></h2>
    <p>Sou designer e produtor audiovisual com atuação em social media e marketing digital. Minha especialidade é aplicar inteligência artificial à criação de vídeos, animações e campanhas. Trabalho no Rio de Janeiro e atendo marcas, agências e criadores de conteúdo de forma remota.</p>
    <p>Há mais de dois anos produzo campanhas para perfumaria e joalheria. Na Essência do Brasil, trabalho com a estratégia e a produção de conteúdo para as redes sociais. Uma dúvida frequente de quem compra online, como escolher uma fragrância à distância, vira pauta para vídeos e carrosséis.</p>
+   <p>Também criei o <a class="lmBio" href="https://lightmotion.online/" target="_blank" rel="noopener noreferrer">Light Motion ↗</a>, uma plataforma de motion design com IA. Levei para o navegador o processo que uso com meus clientes, da primeira conversa sobre o roteiro à entrega do vídeo.</p>
    <p>Você pode chegar com uma ideia, fotos de produto ou gravações prontas. Definimos juntos o objetivo, o estilo e as entregas. Apresento uma prévia para alinhar a direção visual antes de finalizar as peças.</p>
    <a class="inline" href="https://www.linkedin.com/in/davi-pinheiro-de-souza-706505442/" target="_blank" rel="noopener noreferrer">Meu LinkedIn</a>
   </div>
@@ -151,7 +153,7 @@
   </div>
   <form id="brief">
     <div class="fields">
-     <label>Tipo de projeto<select id="service"><option>Vídeo publicitário</option><option>Edição de vídeo</option><option>Motion design</option><option>Animação 3D</option><option>Design e imagens com IA</option><option>Automação com IA</option><option>Identidade visual e design gráfico</option><option>Visualização arquitetônica</option><option>Social media e marketing digital</option><option>Outro projeto</option></select></label>
+     <label>Tipo de projeto<select id="service"><option>Vídeo publicitário</option><option>Edição de vídeo</option><option>Motion design</option><option>Animação 3D</option><option>Design e imagens com IA</option><option>Automação com IA</option><option>Identidade visual e design gráfico</option><option>Visualização arquitetônica</option><option>Social media e marketing digital</option><option>Sites e plataformas com IA</option><option>Outro projeto</option></select></label>
      <label>Prazo desejado<input id="deadline" maxlength="70" placeholder="Ex. Em duas semanas"></label>
     </div>
     <label>O que você tem em mente?<textarea id="idea" rows="3" maxlength="750" placeholder="Ex. Quero apresentar um novo perfume em três Reels de 15 segundos. Já tenho fotos do frasco."></textarea></label>
@@ -170,9 +172,49 @@
   <div class="top"><span class="tag" id="category"></span><button id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 15l6-6m-4-3 2-2a5 5 0 017 7l-3 3M7 10l-3 3a5 5 0 007 7l2-2"/></svg><span>Copiar link</span></button><button class="round" id="closeCase" aria-label="Fechar"><svg><use href="#close"/></svg></button></div>
   <div class="screen"></div>
   <a class="youtubeLink" id="original" target="_blank" rel="noopener noreferrer" hidden>Assistir no YouTube <span aria-hidden="true">↗</span></a><div class="filmstrip" role="group" aria-label="Mídias do projeto"></div>
+  <div class="lmLinks" id="lmLinks" hidden>
+   <a href="https://lightmotion.online/" target="_blank" rel="noopener noreferrer">Visitar Light Motion ↗</a>
+   <a href="https://lightmotion.online/studio" target="_blank" rel="noopener noreferrer">Abrir o Studio ↗</a>
+  </div>
   <div class="detail"><div><h2 id="caseTitle"></h2><p id="description"></p></div><div class="optionList"><button id="similar" class="cta">Pedir orçamento</button><button class="next">Próximo projeto</button></div></div>
  </div>
 </dialog>
+<template id="lmCard">
+ <article class="lmFeature" aria-label="Light Motion, plataforma autoral">
+  <div class="lmCopy">
+   <span class="tag">Projeto autoral · Plataforma web</span>
+   <h3>Light Motion<span>.</span></h3>
+   <p>Criei uma plataforma de motion design com IA para que uma marca possa produzir um vídeo a partir de uma ideia, fotos e um logotipo. Desenvolvi a interface, a assistente criativa e o fluxo de produção até a entrega em MP4.</p>
+   <div class="lmLinks">
+    <a href="https://lightmotion.online/" target="_blank" rel="noopener noreferrer">Visitar site ↗</a>
+    <button class="lmMore">Conhecer o projeto</button>
+   </div>
+  </div>
+  <button type="button" class="lmScene" aria-label="Assistir ao exemplo de motion 3D do Light Motion">
+   <span class="lmWindow" aria-hidden="true">
+    <span class="lmChrome"><i></i><i></i><i></i><span>lightmotion.online</span></span>
+    <span class="lmCanvas">
+     <span class="lmMockBrand"><i class="lmBrand"><b></b><b></b><b></b></i>Light Motion</span>
+     <svg class="lmWaves" viewBox="0 0 240 140"></svg>
+     <span class="lmSlogan">Sua ideia.<br><em>Em motion.</em></span>
+     <span class="lmBrief">Mostre o tênis em 3D<i>↑</i></span>
+     <span class="lmPreview"><img src="nike.webp" alt="" loading="lazy"><span><svg><use href="#play"/></svg></span></span>
+    </span>
+   </span>
+  </button>
+ </article>
+</template>
+<template id="lmSteps">
+ <div class="lmSteps">
+  <div class="lmIntro"><i class="lmBrand"><b></b><b></b><b></b></i>Light Motion</div>
+  <h3>De uma frase ao <em>vídeo final.</em></h3>
+  <ol>
+   <li><b>01 · Ideia</b>O cliente descreve o vídeo em português e anexa a marca, fotos ou uma referência.</li>
+   <li><b>02 · Direção</b>A Astra ajuda a planejar as cenas. O cliente revisa a proposta, escolhe o formato e decide se quer narração.</li>
+   <li><b>03 · Entrega</b>Depois de confirmar a produção, o cliente acompanha o projeto, pede ajustes e baixa o MP4.</li>
+  </ol>
+ </div>
+</template>
 <template id="report">
  <div class="report">
   <div class="feedCrop"><img src="essencia-feed.jpg" alt="Doze posts da Essência do Brasil, entre carrosséis educativos, fotos e demonstrações de produto"></div>
