@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0a0a">
+<title>Davi Pinheiro — Especialista em IA, Design e Produção Audiovisual</title>
+<link rel="canonical" href="https://light-blip-design.github.io/davi-pinheiro/">
+<meta property="og:title" content="Davi Pinheiro — IA, produção audiovisual e design">
+<meta property="og:description" content="Conheça meus projetos de animação, motion design, edição e identidade visual. Escolha uma referência e peça uma proposta.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://light-blip-design.github.io/davi-pinheiro/familia.webp">
+<meta name="description" content="Conheça os vídeos, animações 3D e campanhas de Davi Pinheiro. Projetos para Cleide Lifestyle, Essência do Brasil e RONCO299. Solicite uma proposta.">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="inter-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="sculpture.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<script src="motion.js" defer></script>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body id="inicio">
+<a class="skip" href="#projetos">Ir aos projetos</a>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 4.6a1.8 1.8 0 012.7-1.55l13 7.4a1.8 1.8 0 010 3.1l-13 7.4A1.8 1.8 0 015 19.4z" fill="currentColor"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="M3 6l9 7 9-7"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" stroke="currentColor" stroke-width="1.8" fill="none"/></symbol>
+<symbol id="images" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="3" width="16" height="15" rx="2"/><path d="M2 7v12q0 2 2 2h13M5 15l5-5 4 4 3-3 4 4"/><circle cx="16" cy="7" r="1"/></g></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#inicio" aria-label="Davi Pinheiro, início"><img src="icon.svg" alt="DP" width="66" height="41"></a>
+  <nav id="nav" aria-label="Principal">
+   <a href="#inicio" aria-current="location">Início</a>
+   <a href="#projetos">Projetos</a>
+   <a href="#servicos">Serviços</a>
+   <a href="#sobre">Sobre</a>
+  </nav>
+  <a class="contact" href="#contato"><svg><use href="#mail"/></svg>Pedir orçamento</a>
+  <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+ </div>
+</header>
+<main>
+ <section class="wrap intro" aria-labelledby="title">
+  <div class="introText">
+   <div class="specialty"><svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="currentColor" stroke-width="4.2"><path id="cross" d="M16 0v32M0 16h32"/><use href="#cross" transform="rotate(30 16 16)"/><use href="#cross" transform="rotate(60 16 16)"/></g></svg>Especialista em IA aplicada ao audiovisual</div>
+   <h1 id="title"><span><b>Davi</b></span> <span><b>Pinheiro<i>.</i></b></span></h1>
+   <p><strong>Designer, produtor e editor de vídeo.</strong> Crio campanhas, animações 3D e conteúdo para marcas e criadores, do roteiro à edição final.</p>
+   <div class="watch">
+    <button class="cta" id="reel"><svg><use href="#play"/></svg>Assistir showreel</button>
+    <div class="time" aria-label="24 segundos"><span aria-hidden="true" class="wave"></span>00:24</div>
+   </div>
+  </div>
+  <div class="art" aria-hidden="true"><div class="object"><img src="sculpture.webp" alt="" fetchpriority="high"><canvas></canvas></div></div>
+  <button id="pause" aria-label="Pausar animação" title="Pausar animação" hidden><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg></button>
+ </section>
+ <section class="spotlight wrap" aria-label="Projetos em destaque">
+  <div class="results" role="tablist" aria-label="Conheça os projetos em números">
+   <button role="tab" id="t-family" aria-controls="family" aria-selected="true"><b>1,7 <i>mi</i></b><span>seguidores da criadora<br> Cleide Lifestyle</span></button>
+   <button role="tab" id="t-catalog" aria-controls="catalog" aria-selected="false" tabindex="-1"><b>5.000</b><span>imagens criadas com IA<br> para 1.000 produtos</span></button>
+   <button role="tab" id="t-channel" aria-controls="channel" aria-selected="false" tabindex="-1"><b>100 <i>mil+</i></b><span>visualizações em 3 dias<br> no meu canal de animação</span></button>
+  </div>
+  <article class="feature" id="family" role="tabpanel" aria-labelledby="t-family">
+    <button class="featureArt" data-open="gege" aria-label="Assistir a Na Hortinha da Gegê"><img src="familia.webp" alt="Cleide e a família em um piquenique com o cabritinho Téo"><span class="play"><svg><use href="#play"/></svg></span></button>
+    <div class="story">
+     <p class="tag">Cleide Lifestyle Kids</p>
+     <h2>Do sítio para a tela e o papel<span>.</span></h2>
+     <p>Trabalhei com Cleide Lifestyle, criadora com <strong>1,7 milhão de seguidores</strong>, para transformar a rotina da família em uma série de dez clipes animados.</p>
+     <p>Levei os mesmos personagens para um livro com 40 páginas de atividades. Na contracapa, um QR Code conecta as crianças à playlist dos clipes.</p>
+     <div class="storyLinks"><button data-open="gege">Assistir ao clipe</button><button data-open="book0">Folhear o livro</button></div>
+    </div>
+  </article>
+  <article class="feature" id="catalog" role="tabpanel" aria-labelledby="t-catalog" hidden>
+    <button class="featureArt" data-open="catalogo" aria-label="Conhecer a ferramenta de catálogo"><img loading="lazy" src="catalogo.webp" alt="Painel com os produtos e a revisão de cada imagem"></button>
+    <div class="story">
+     <p class="tag">Essência do Brasil</p><h2>Um catálogo de mil produtos<span>.</span></h2>
+     <p>Como produzir cinco fotos para cada item de uma loja inteira? Desenvolvi uma ferramenta que lê o cadastro de cada produto e cria uma série de imagens com inteligência artificial.</p>
+     <p>Antes de publicar na Nuvemshop e no Bling, a equipe pode revisar as imagens e refazer apenas as que precisam de ajuste.</p>
+     <div class="storyLinks"><button data-open="catalogo">Ver ferramenta</button><button data-open="dark">Ver fotos de produto</button></div>
+    </div>
+  </article>
+  <article class="feature" id="channel" role="tabpanel" aria-labelledby="t-channel" hidden>
+    <button class="featureArt" data-open="canal" aria-label="Ver cenas do canal de animação"><img loading="lazy" src="canal.webp" alt="Personagem em 3D de uma das histórias do canal"></button>
+    <div class="story">
+     <p class="tag">Canal autoral de animação 3D</p><h2>Histórias curtas para o celular<span>.</span></h2>
+     <p>Nos primeiros três dias, meu canal de histórias animadas passou de <strong>100 mil visualizações</strong>. Cada vídeo começa com uma pergunta que a história responde em poucos segundos.</p>
+     <p>Escrevi os roteiros, desenvolvi os personagens e combinei a narração com cortes pensados para a tela vertical.</p>
+     <div class="storyLinks"><button data-open="canal">Conhecer o projeto</button></div>
+    </div>
+  </article>
+ </section>
+ <section class="work wrap" id="projetos" aria-labelledby="projectsTitle">
+  <div class="tools"><h2 id="projectsTitle">Portfólio<span>.</span></h2><div class="filters" role="group" aria-label="Filtrar por especialidade"></div></div>
+  <div id="grid"></div>
+  <button class="more" id="more">Ver mais projetos <span aria-hidden="true">+</span></button>
+ </section>
+ <section id="servicos" class="wrap services" aria-labelledby="offer">
+  <div class="offer">
+   <p class="tag">Serviços</p>
+   <h2 id="offer">O que posso criar para você<span>.</span></h2>
+   <div class="serviceList">
+    <details name="service" open><summary>Anúncios e conteúdo para marcas</summary><p>Do lançamento de um produto a uma campanha recorrente, preparo roteiro, cenas, narração e versões com diferentes aberturas para testar nas redes sociais.</p><button class="sample" data-open="ugc">Ver anúncios com apresentadoras virtuais</button></details>
+    <details name="service"><summary>Edição de vídeo e pós-produção</summary><p>Transformo gravações, entrevistas ou uma narração em vídeos para YouTube, Reels e Shorts. Cuido dos cortes, do som, das legendas e da adaptação para cada tela.</p><button class="sample" data-open="moto">Ver edição para o RONCO299</button></details>
+    <details name="service"><summary>Motion design e animação 3D</summary><p>Crio demonstrações de software, filmes de produto e séries com personagens. Defino o estilo visual e planejo os movimentos antes de animar cada cena.</p><button class="sample" data-open="watch">Ver o filme do Meridiano M01</button></details>
+    <details name="service"><summary>Design e fotografia de produto com IA</summary><p>Parto da foto do produto para desenvolver rótulos, imagens de catálogo e peças de campanha. A mesma identidade acompanha a embalagem, a loja e as redes sociais.</p><button class="sample" data-open="lavanda-banner">Ver a campanha Lavanda Sublime</button></details>
+    <details name="service"><summary>Identidade visual e design gráfico</summary><p>Desenho marcas, defino cores e tipografia e crio peças para os canais em que seu público encontra você, da foto de perfil à capa de um vídeo.</p><button class="sample" data-open="grao">Ver a transformação da Grão Norte</button></details>
+    <details name="service"><summary>Apresentações de interiores em 3D</summary><p>Transformo a planta de um imóvel em imagens que ajudam o cliente a entender a circulação, a escolha de materiais e a posição dos móveis.</p><button class="sample" data-open="planta">Comparar a planta com a vista 3D</button></details>
+    <details name="service"><summary>Automação de catálogos com IA</summary><p>Desenvolvo ferramentas para produzir imagens em série a partir do cadastro da loja, com revisão humana e integração aos canais de venda.</p><button class="sample" data-open="catalogo">Conhecer o painel da Essência do Brasil</button></details>
+   </div>
+  </div>
+  <figure class="compare">
+    <div class="slider">
+     <img loading="lazy" alt="Frasco final com tratamento de luz e rótulo" src="studio.webp">
+     <img loading="lazy" class="before" alt="Foto original do frasco sem rótulo" src="bastidor.webp">
+     <span class="leftLabel">Antes</span><span class="rightLabel">Depois</span>
+     <div class="divider"><span></span></div>
+     <input id="slider" type="range" min="0" max="100" value="47" aria-label="Comparar a foto original com a imagem final do perfume">
+    </div>
+    <figcaption><strong>Lavanda Sublime</strong>Arraste para comparar a foto original e a arte final.</figcaption>
+  </figure>
+ </section>
+ <section class="about wrap" id="sobre" aria-labelledby="bio">
+  <div class="portrait"><img src="davi.webp" loading="lazy" alt="Davi Pinheiro"></div>
+  <div><p class="tag">Sobre mim</p><h2 id="bio">Davi Pinheiro<span>.</span></h2>
+   <p>Sou designer e produtor audiovisual especializado em inteligência artificial, edição de vídeo e motion design. Trabalho no Rio de Janeiro e atendo marcas, agências e criadores de conteúdo de forma remota.</p>
+   <p>Há mais de dois anos produzo campanhas para lojas de perfumaria e joalheria. Aprendi a cuidar dos detalhes que orientam uma compra online, como a textura do vidro, a leitura do rótulo e o caimento de uma joia.</p>
+   <p>Você pode chegar com uma ideia, fotos de produto ou gravações prontas. Definimos juntos o objetivo, o estilo e as entregas. Apresento uma prévia para alinhar a direção visual antes de finalizar as peças.</p>
+   <a class="inline" href="https://www.linkedin.com/in/davi-pinheiro-de-souza-706505442/" target="_blank" rel="noopener noreferrer">Meu LinkedIn</a>
+  </div>
+ </section>
+ <section id="contato" class="wrap end" aria-labelledby="talk">
+  <div class="pitch"><p class="tag">Orçamento</p>
+   <h2 id="talk">Vamos criar juntos<span>?</span></h2>
+   <p>Atendo projetos pontuais e produções mensais. Conte o que precisa para que eu possa propor os formatos, o investimento e o prazo de entrega.</p>
+   <p>Veio pelo 99Freelas? Copie a mensagem e envie pelo chat do projeto.</p>
+  </div>
+  <form id="brief">
+    <div class="fields">
+     <label>Tipo de projeto<select id="service"><option>Vídeo publicitário</option><option>Edição de vídeo</option><option>Motion design</option><option>Animação 3D</option><option>Design e imagens com IA</option><option>Automação com IA</option><option>Identidade visual e design gráfico</option><option>Visualização arquitetônica</option><option>Outro projeto</option></select></label>
+     <label>Prazo desejado<input id="deadline" maxlength="70" placeholder="Ex. Em duas semanas"></label>
+    </div>
+    <label>O que você tem em mente?<textarea id="idea" rows="3" maxlength="750" placeholder="Ex. Quero apresentar um novo perfume em três Reels de 15 segundos. Já tenho fotos do frasco."></textarea></label>
+    <div class="reference" hidden><span></span><button type="button" aria-label="Remover referência"><svg><use href="#close"/></svg></button></div>
+    <div class="submitRow"><button type="submit" class="cta"><svg><use href="#mail"/></svg>Abrir no e-mail</button><button type="button" id="copyBrief">Copiar mensagem</button></div>
+    <output id="feedback" aria-live="polite"></output>
+  </form>
+  <div class="mailbox"><a href="mailto:davipinheiro765@gmail.com?subject=Or%C3%A7amento%20de%20projeto"><svg><use href="#mail"/></svg>davipinheiro765@gmail.com</a>
+  <button id="copy" aria-label="Copiar e-mail" title="Copiar e-mail"><svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 00-2-2H4a2 2 0 00-2 2v9a2 2 0 002 2h1"/></svg></button></div>
+  <output id="copied"></output>
+ </section>
+</main>
+<footer class="wrap"><span>© Davi Pinheiro <span id="year"></span></span><a href="#inicio">Voltar ao início</a></footer>
+<dialog aria-labelledby="caseTitle" id="viewer">
+ <div class="panel">
+  <div class="top"><span class="tag" id="category"></span><button id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 15l6-6m-4-3 2-2a5 5 0 017 7l-3 3M7 10l-3 3a5 5 0 007 7l2-2"/></svg><span>Copiar link</span></button><button class="round" id="closeCase" aria-label="Fechar"><svg><use href="#close"/></svg></button></div>
+  <div class="screen"></div><div class="filmstrip" role="group" aria-label="Mídias do projeto"></div>
+  <div class="detail"><div><h2 id="caseTitle"></h2><p id="description"></p></div><div class="optionList"><button id="similar" class="cta">Pedir orçamento</button><button class="next">Próximo projeto</button></div></div>
+ </div>
+</dialog>
+</body></html>
