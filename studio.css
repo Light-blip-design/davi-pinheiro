@@ -139,3 +139,63 @@ figcaption strong{display:block;font-size:1.17rem;color:#fff;font-weight:550;mar
 @media(max-width:375px){.results span{font-size:.75rem}.results b{font-size:1.27rem}.introText p strong{display:inline}.storyLinks button{padding:11px}.end .mailbox{gap:8px}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
 html.paused .specialty svg{animation-play-state:paused}
+
+.results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2%}
+.results button{flex-direction:column;align-items:flex-start;justify-content:flex-start!important;gap:9px}
+.results span{font-size:clamp(.85rem,1.07vw,1.08rem)}
+.results b{font-size:clamp(1.9rem,3.25vw,3.65rem)}
+.featureArt.feedArt{aspect-ratio:591/523;max-width:574px;justify-self:center}
+.featureArt.feedArt img{width:100%;height:100%;object-position:50% 11.89%;aspect-ratio:auto}
+.report{height:auto;display:grid;grid-template-columns:34% 1fr;align-items:center;gap:6%;padding:3.4% 5%;background:linear-gradient(120deg,#211c17,#0e0d0d 62%);text-align:left}
+.feedCrop{aspect-ratio:591/1050;overflow:hidden;border-radius:10px;width:100%}
+.feedCrop img{width:100%;height:100%;object-fit:cover;object-position:50% 39%}
+.reportData .tag{font-size:.77rem}
+.reportData .range{margin:7px 0 6%;font-size:.91rem;color:#bbb}
+.reportData strong{display:block;font-size:clamp(2rem,6vw,4.5rem);letter-spacing:-.063em;line-height:1.03;margin-bottom:5px}
+.reportData em{font-style:normal;color:#9ee9aa;font-size:.88rem;letter-spacing:0;margin-left:5px;font-weight:510}
+.reportData dl{margin:5% 0 4%;padding-top:5%;border-top:1px solid #393939;display:flex;gap:8%}
+.reportData dt{color:#cecece;font-size:.87rem}
+.reportData dd{margin:6px 0;font-size:clamp(1.15rem,2.55vw,1.9rem);letter-spacing:-.04em;font-weight:570}
+.reportData small{color:#aaa;display:block;font-size:.8rem}
+.screen .insights{height:auto;width:min(100%,76dvh);aspect-ratio:591/410;overflow:hidden}
+.insights img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.reportTabs:not(:empty){margin-top:16px;gap:8px}
+.reportTabs button{border:1px solid #575757;width:auto;aspect-ratio:auto;padding:9px 15px;border-radius:40px;font-size:.9rem;color:#ddd}
+.reportTabs button[aria-pressed=true]{background:var(--orange);color:black}
+.screen iframe{border:0;width:100%;max-height:59dvh;aspect-ratio:16/9;height:auto}
+.tall .screen iframe{width:min(100%,33.75dvh);aspect-ratio:9/16;height:auto;max-height:60dvh}
+.youtubeLink{display:flex;align-items:center;gap:5px;margin:12px auto 0;width:max-content;font-size:.93rem;color:#eee;border-bottom:1px solid #777}
+.youtubeLink:hover{color:var(--orange)}
+.youtubeLink[hidden]{display:none}
+.videoCover .frame img{transform:scale(1.19)}
+.videoCover:hover .frame img{transform:scale(1.24)}
+.verticalCover .frame img{transform:scale(2.43)}
+.verticalCover:hover .frame img{transform:scale(2.52)}
+.frame.fallback{background:linear-gradient(130deg,#53220d,#23201c);display:grid;place-items:center}
+.frame.fallback:before{content:'YouTube ↗';font-size:1.45rem;font-weight:670}
+@media(max-width:1150px){.tools{flex-wrap:wrap}.filters button{padding:9px 13px}}
+@media(max-width:890px){.results span{font-size:.82rem}.reportData dd em{font-size:.74rem}}
+@media(max-width:680px){
+ .results{grid-template-columns:1fr 1fr;gap:0 5%}
+ .results button{padding:18px 0 20px;gap:6px}
+ .results b{font-size:clamp(1.55rem,6.75vw,2rem)}
+ .results span{font-size:clamp(.77rem,3.23vw,.9rem)}
+ .results br{display:block}
+ .featureArt.feedArt{width:100%;align-self:center}
+ .filters{display:grid;grid-template-columns:repeat(3,1fr)}
+ .filters button{font-size:.83rem;padding:9px 3px}
+ .filters button:last-child{grid-column:span 3}
+ .report{padding:0;gap:0;display:flex;flex-direction:column}
+ .feedCrop{aspect-ratio:591/261;border-radius:0}
+ .feedCrop img{object-position:50% 60.4%}
+ .reportData{width:100%;padding:19px 6%}
+ .reportData .range{font-size:.8rem;margin:5px 0 14px}
+ .reportData strong{font-size:clamp(2.1rem,10vw,3rem)}
+ .reportData dl{gap:4%;justify-content:space-between}
+ .reportData dt{font-size:.775rem}
+ .reportData dd{font-size:1.18rem}
+ .reportData dd em{display:none}
+ .reportData small{font-size:.72rem}
+ .reportTabs button{font-size:.775rem;padding:9px 10px}
+ .reportTabs:not(:empty){gap:5px}
+}

@@ -7,18 +7,18 @@
 <title>Davi Pinheiro — Especialista em IA, Design e Produção Audiovisual</title>
 <link rel="canonical" href="https://light-blip-design.github.io/davi-pinheiro/">
 <meta property="og:title" content="Davi Pinheiro — IA, produção audiovisual e design">
-<meta property="og:description" content="Conheça meus projetos de animação, motion design, edição e identidade visual. Escolha uma referência e peça uma proposta.">
+<meta property="og:description" content="Conheça meu trabalho de social media, marketing digital, edição, design e animação. Escolha uma referência e peça uma proposta.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:image" content="https://light-blip-design.github.io/davi-pinheiro/familia.webp">
-<meta name="description" content="Conheça os vídeos, animações 3D e campanhas de Davi Pinheiro. Projetos para Cleide Lifestyle, Essência do Brasil e RONCO299. Solicite uma proposta.">
+<meta name="description" content="Conheça os trabalhos de Davi Pinheiro em social media, audiovisual e marketing digital. Projetos para Cleide Lifestyle, Essência do Brasil e RONCO299. Solicite uma proposta.">
 <link rel="icon" href="icon.svg">
 <link rel="preload" href="inter-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="sculpture.webp" as="image">
 <link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
+<script src="app.js?v=3" defer></script>
 <script src="motion.js" defer></script>
-<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="studio.css?v=3">
 </head>
 <body id="inicio">
 <a class="skip" href="#projetos">Ir aos projetos</a>
@@ -46,7 +46,7 @@
   <div class="introText">
    <div class="specialty"><svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="currentColor" stroke-width="4.2"><path id="cross" d="M16 0v32M0 16h32"/><use href="#cross" transform="rotate(30 16 16)"/><use href="#cross" transform="rotate(60 16 16)"/></g></svg>Especialista em IA aplicada ao audiovisual</div>
    <h1 id="title"><span><b>Davi</b></span> <span><b>Pinheiro<i>.</i></b></span></h1>
-   <p><strong>Designer, produtor e editor de vídeo.</strong> Crio campanhas, animações 3D e conteúdo para marcas e criadores, do roteiro à edição final.</p>
+   <p><strong>Designer, produtor e editor de vídeo.</strong> Uno estratégia de marketing e criação audiovisual para planejar redes sociais, lançar campanhas e contar histórias em 3D.</p>
    <div class="watch">
     <button class="cta" id="reel"><svg><use href="#play"/></svg>Assistir showreel</button>
     <div class="time" aria-label="24 segundos"><span aria-hidden="true" class="wave"></span>00:24</div>
@@ -57,11 +57,24 @@
  </section>
  <section class="spotlight wrap" aria-label="Projetos em destaque">
   <div class="results" role="tablist" aria-label="Conheça os projetos em números">
-   <button role="tab" id="t-family" aria-controls="family" aria-selected="true"><b>1,7 <i>mi</i></b><span>seguidores da criadora<br> Cleide Lifestyle</span></button>
+   <button role="tab" id="t-social" aria-controls="social" aria-selected="true"><b>2,32 <i>mi</i></b><span>visualizações em 30 dias<br> Essência do Brasil</span></button>
+   <button role="tab" id="t-family" aria-controls="family" aria-selected="false" tabindex="-1"><b>1,7 <i>mi</i></b><span>seguidores da criadora<br> Cleide Lifestyle</span></button>
    <button role="tab" id="t-catalog" aria-controls="catalog" aria-selected="false" tabindex="-1"><b>5.000</b><span>imagens criadas com IA<br> para 1.000 produtos</span></button>
    <button role="tab" id="t-channel" aria-controls="channel" aria-selected="false" tabindex="-1"><b>100 <i>mil+</i></b><span>visualizações em 3 dias<br> no meu canal de animação</span></button>
   </div>
-  <article class="feature" id="family" role="tabpanel" aria-labelledby="t-family">
+  <article class="feature" id="social" role="tabpanel" aria-labelledby="t-social">
+   <button class="featureArt feedArt" data-open="essencia" aria-label="Ver publicações e resultados da Essência do Brasil">
+    <img src="essencia-feed.jpg" alt="Publicações da Essência do Brasil sobre perfumes, óleos essenciais e presentes">
+   </button>
+   <div class="story">
+    <p class="tag">Essência do Brasil · Social media</p>
+    <h2>Como escolher um perfume pela tela<span>?</span></h2>
+    <p>Na Essência do Brasil, cuido do marketing e da produção de conteúdo para as redes sociais. Transformo dúvidas de compra em vídeos, carrosséis e campanhas que apresentam as notas de cada fragrância e mostram o produto em uso.</p>
+    <p>De 29 de novembro a 28 de dezembro, o perfil registrou <strong>2.321.908 visualizações</strong> e um saldo de <strong>2.773 novos seguidores</strong>.</p>
+    <div class="storyLinks"><button data-open="essencia">Ver resultados</button><button data-open="essencia-ugc">Assistir ao vídeo UGC</button></div>
+   </div>
+  </article>
+  <article class="feature" id="family" role="tabpanel" aria-labelledby="t-family" hidden>
     <button class="featureArt" data-open="gege" aria-label="Assistir a Na Hortinha da Gegê"><img src="familia.webp" alt="Cleide e a família em um piquenique com o cabritinho Téo"><span class="play"><svg><use href="#play"/></svg></span></button>
     <div class="story">
      <p class="tag">Cleide Lifestyle Kids</p>
@@ -100,7 +113,8 @@
    <p class="tag">Serviços</p>
    <h2 id="offer">O que posso criar para você<span>.</span></h2>
    <div class="serviceList">
-    <details name="service" open><summary>Anúncios e conteúdo para marcas</summary><p>Do lançamento de um produto a uma campanha recorrente, preparo roteiro, cenas, narração e versões com diferentes aberturas para testar nas redes sociais.</p><button class="sample" data-open="ugc">Ver anúncios com apresentadoras virtuais</button></details>
+    <details name="service" open><summary>Social media e marketing digital</summary><p>Planejo o calendário editorial, defino pautas e produzo Reels, carrosséis e campanhas sazonais. Acompanho visualizações e crescimento do perfil para orientar os próximos conteúdos.</p><button class="sample" data-open="essencia">Ver os resultados da Essência do Brasil</button></details>
+    <details name="service"><summary>Anúncios e conteúdo para marcas</summary><p>Do lançamento de um produto a uma campanha recorrente, preparo roteiro, cenas, narração e versões com diferentes aberturas para testar nas redes sociais.</p><button class="sample" data-open="ugc">Ver anúncios com apresentadoras virtuais</button></details>
     <details name="service"><summary>Edição de vídeo e pós-produção</summary><p>Transformo gravações, entrevistas ou uma narração em vídeos para YouTube, Reels e Shorts. Cuido dos cortes, do som, das legendas e da adaptação para cada tela.</p><button class="sample" data-open="moto">Ver edição para o RONCO299</button></details>
     <details name="service"><summary>Motion design e animação 3D</summary><p>Crio demonstrações de software, filmes de produto e séries com personagens. Defino o estilo visual e planejo os movimentos antes de animar cada cena.</p><button class="sample" data-open="watch">Ver o filme do Meridiano M01</button></details>
     <details name="service"><summary>Design e fotografia de produto com IA</summary><p>Parto da foto do produto para desenvolver rótulos, imagens de catálogo e peças de campanha. A mesma identidade acompanha a embalagem, a loja e as redes sociais.</p><button class="sample" data-open="lavanda-banner">Ver a campanha Lavanda Sublime</button></details>
@@ -123,8 +137,8 @@
  <section class="about wrap" id="sobre" aria-labelledby="bio">
   <div class="portrait"><img src="davi.webp" loading="lazy" alt="Davi Pinheiro"></div>
   <div><p class="tag">Sobre mim</p><h2 id="bio">Davi Pinheiro<span>.</span></h2>
-   <p>Sou designer e produtor audiovisual especializado em inteligência artificial, edição de vídeo e motion design. Trabalho no Rio de Janeiro e atendo marcas, agências e criadores de conteúdo de forma remota.</p>
-   <p>Há mais de dois anos produzo campanhas para lojas de perfumaria e joalheria. Aprendi a cuidar dos detalhes que orientam uma compra online, como a textura do vidro, a leitura do rótulo e o caimento de uma joia.</p>
+   <p>Sou designer e produtor audiovisual com atuação em social media e marketing digital. Minha especialidade é aplicar inteligência artificial à criação de vídeos, animações e campanhas. Trabalho no Rio de Janeiro e atendo marcas, agências e criadores de conteúdo de forma remota.</p>
+   <p>Há mais de dois anos produzo campanhas para perfumaria e joalheria. Na Essência do Brasil, trabalho com a estratégia e a produção de conteúdo para as redes sociais. Uma dúvida frequente de quem compra online, como escolher uma fragrância à distância, vira pauta para vídeos e carrosséis.</p>
    <p>Você pode chegar com uma ideia, fotos de produto ou gravações prontas. Definimos juntos o objetivo, o estilo e as entregas. Apresento uma prévia para alinhar a direção visual antes de finalizar as peças.</p>
    <a class="inline" href="https://www.linkedin.com/in/davi-pinheiro-de-souza-706505442/" target="_blank" rel="noopener noreferrer">Meu LinkedIn</a>
   </div>
@@ -137,7 +151,7 @@
   </div>
   <form id="brief">
     <div class="fields">
-     <label>Tipo de projeto<select id="service"><option>Vídeo publicitário</option><option>Edição de vídeo</option><option>Motion design</option><option>Animação 3D</option><option>Design e imagens com IA</option><option>Automação com IA</option><option>Identidade visual e design gráfico</option><option>Visualização arquitetônica</option><option>Outro projeto</option></select></label>
+     <label>Tipo de projeto<select id="service"><option>Vídeo publicitário</option><option>Edição de vídeo</option><option>Motion design</option><option>Animação 3D</option><option>Design e imagens com IA</option><option>Automação com IA</option><option>Identidade visual e design gráfico</option><option>Visualização arquitetônica</option><option>Social media e marketing digital</option><option>Outro projeto</option></select></label>
      <label>Prazo desejado<input id="deadline" maxlength="70" placeholder="Ex. Em duas semanas"></label>
     </div>
     <label>O que você tem em mente?<textarea id="idea" rows="3" maxlength="750" placeholder="Ex. Quero apresentar um novo perfume em três Reels de 15 segundos. Já tenho fotos do frasco."></textarea></label>
@@ -154,8 +168,25 @@
 <dialog aria-labelledby="caseTitle" id="viewer">
  <div class="panel">
   <div class="top"><span class="tag" id="category"></span><button id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 15l6-6m-4-3 2-2a5 5 0 017 7l-3 3M7 10l-3 3a5 5 0 007 7l2-2"/></svg><span>Copiar link</span></button><button class="round" id="closeCase" aria-label="Fechar"><svg><use href="#close"/></svg></button></div>
-  <div class="screen"></div><div class="filmstrip" role="group" aria-label="Mídias do projeto"></div>
+  <div class="screen"></div>
+  <a class="youtubeLink" id="original" target="_blank" rel="noopener noreferrer" hidden>Assistir no YouTube <span aria-hidden="true">↗</span></a><div class="filmstrip" role="group" aria-label="Mídias do projeto"></div>
   <div class="detail"><div><h2 id="caseTitle"></h2><p id="description"></p></div><div class="optionList"><button id="similar" class="cta">Pedir orçamento</button><button class="next">Próximo projeto</button></div></div>
  </div>
 </dialog>
+<template id="report">
+ <div class="report">
+  <div class="feedCrop"><img src="essencia-feed.jpg" alt="Doze posts da Essência do Brasil, entre carrosséis educativos, fotos e demonstrações de produto"></div>
+  <div class="reportData">
+   <p class="tag">Desempenho do perfil</p>
+   <p class="range">29 de nov. a 28 de dez. · 30 dias</p>
+   <strong>2.321.908</strong>
+   <p>visualizações <em>+30,2%</em></p>
+   <dl>
+    <div><dt>Seguidores ao final</dt><dd>28.151 <em>+11,1%</em></dd></div>
+    <div><dt>Saldo de seguidores</dt><dd>+2.773</dd></div>
+   </dl>
+   <small>Variações em relação a 28 de novembro.</small>
+  </div>
+ </div>
+</template>
 </body></html>
