@@ -36,7 +36,7 @@ const projects=[
  ['canal','Histórias em 3D','Animação','Canal autoral','Meu canal de animação ultrapassou 100 mil visualizações nos primeiros três dias. Para cada história, escrevi uma abertura em forma de pergunta, defini o visual dos personagens e dirigi as cenas em formato vertical.',null,['canal','cases','cenas','personagens']],
  ['pingo','Pingo — Um link','Motion','Estudo de interface','Um estudo de interface para um serviço de agendamento. Em 18 segundos, uma troca de mensagens se transforma em um calendário. Usei o movimento para guiar o olhar até a escolha do horário.']
 ].map(([id,title,cat,tag,desc,focus,slides])=>({id,title,cat,tag,desc,focus,slides:slides||[id+'.mp4']}))
-const reel={id:'showreel',title:'Davi Pinheiro — Showreel',cat:'Showreel',tag:'24 segundos',desc:'Uma seleção de animações, campanhas, edições e estudos de motion design.',slides:['reel.mp4']}
+const reel={id:'showreel',title:'Davi Pinheiro — Showreel',cat:'Showreel',tag:'32 segundos',desc:'Uma seleção de animações, campanhas, edições e estudos de motion design.',slides:['showreel-davi.mp4']}
 const icon=n=>'<svg aria-hidden="true"><use href="#'+n+'"/></svg>'
 const youtube={
  'deus-meu':{id:'MyWEdDdDwUU'},
@@ -110,7 +110,7 @@ function selectSlide(i){
  const key=isYoutube(current.id)?current.id:path
  const yt=isYoutube(key)?youtube[key]:null
  original.hidden=!yt
- viewer.classList.toggle('tall',yt?!!yt.short:movie&&!['watch','gege','teo','pingo','gemini','reel'].includes(current.id))
+ viewer.classList.toggle('tall',yt?!!yt.short:movie&&!['watch','gege','teo','pingo','gemini','showreel'].includes(current.id))
  const lm=current.id===lmId
  if(lm){
   viewer.classList.toggle('tall',path==='nike.mp4')
