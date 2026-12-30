@@ -36,7 +36,7 @@ const projects=[
  ['canal','Histórias em 3D','Animação','Canal autoral','Meu canal de animação ultrapassou 100 mil visualizações nos primeiros três dias. Para cada história, escrevi uma abertura em forma de pergunta, defini o visual dos personagens e dirigi as cenas em formato vertical.',null,['canal','cases','cenas','personagens']],
  ['pingo','Pingo — Um link','Motion','Estudo de interface','Um estudo de interface para um serviço de agendamento. Em 18 segundos, uma troca de mensagens se transforma em um calendário. Usei o movimento para guiar o olhar até a escolha do horário.']
 ].map(([id,title,cat,tag,desc,focus,slides])=>({id,title,cat,tag,desc,focus,slides:slides||[id+'.mp4']}))
-const reel={id:'showreel',title:'Davi Pinheiro — Showreel',cat:'Showreel',tag:'32 segundos',desc:'Uma seleção de animações, campanhas, edições e estudos de motion design.',slides:['showreel-davi.mp4']}
+const reel={id:'showreel',title:'Davi Pinheiro — Showreel',cat:'Showreel',tag:'44 segundos',desc:'Uma seleção de animações, campanhas, edições e estudos de motion design.',slides:['davi-44.mp4']}
 const icon=n=>'<svg aria-hidden="true"><use href="#'+n+'"/></svg>'
 const youtube={
  'deus-meu':{id:'MyWEdDdDwUU'},
@@ -133,7 +133,7 @@ function selectSlide(i){
   screenEl.innerHTML='<div class="insights"><img src="essencia-painel.jpg" alt="Painel de 30 dias. 2.321.908 visualizações, 28.151 seguidores e saldo de 2.773 seguidores."></div>'
  }else{
   const el=document.createElement(movie?'video':'img')
-  if(movie){if(current.id==='ugc')el.poster=imageUrl(path.slice(0,-4));el.setAttribute('aria-label',lm?lmFilms[slide][0]:current.title);el.controls=true;el.playsInline=true;el.preload='auto';el.src=path}
+  if(movie){if(current.id==='showreel')el.poster='capa-44.jpg';if(current.id==='ugc')el.poster=imageUrl(path.slice(0,-4));el.setAttribute('aria-label',lm?lmFilms[slide][0]:current.title);el.controls=true;el.playsInline=true;el.preload='auto';el.src=path}
   else{el.alt=current.title+' — imagem '+(slide+1);el.src=imageUrl(path)}
   screenEl.append(el)
   if(movie)el.play().catch(()=>{})
